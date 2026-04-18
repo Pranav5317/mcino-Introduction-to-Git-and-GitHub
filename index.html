@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prana Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="home">
+    <h1 class="logo">Prana</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#recommendations">Recommendations</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="Profile photo" class="profile" />
+    <h3 class="about-name">Prana K</h3>
+    <p>
+      I am an aspiring web developer who enjoys building clean, user-friendly interfaces.
+      I am currently focused on HTML, CSS, JavaScript, and responsive page design.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-box">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Git</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>Developed a single-page portfolio with anchor navigation and custom styling.</p>
+    </div>
+    <div class="project">
+      <h3>Product Landing Page</h3>
+      <p>Built a responsive landing page with visual hierarchy and call-to-action blocks.</p>
+    </div>
+    <div class="project">
+      <h3>Recommendation Manager</h3>
+      <p>Implemented dynamic recommendation submission with instant UI updates.</p>
+    </div>
+  </section>
+
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div id="recommendationList">
+      <p class="recommendation">"Very detail-oriented and consistent with deadlines."</p>
+      <p class="recommendation">"Creates clean designs and explains code clearly."</p>
+      <p class="recommendation">"A strong team player with great problem-solving skills."</p>
+    </div>
+    <input id="recommendationInput" type="text" placeholder="Write a recommendation" />
+    <button id="addRecommendationBtn">Submit</button>
+  </section>
+
+  <a href="#home" class="home-icon" aria-label="Back to top">&#8962;</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
