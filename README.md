@@ -26,3 +26,4 @@ bash simple-interest.sh
 - Time: `2`
 
 Simple Interest = `100.00`
+\nMain branch preparation for merge test.
