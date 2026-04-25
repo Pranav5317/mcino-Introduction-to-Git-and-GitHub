@@ -27,3 +27,4 @@ bash simple-interest.sh
 
 Simple Interest = `100.00`
 \nMain branch preparation for merge test.
+\nBug fix typo branch merge test.
