@@ -1,25 +1,28 @@
-# Interactive Personal Portfolio Website using HTML, CSS, and JavaScript
+# Simple Interest Calculator
 
 ## Description
-This project is a responsive and interactive personal portfolio website built with HTML, CSS, and JavaScript. It showcases profile information, technical skills, project highlights, and recommendations in a clean single-page layout.
+This repository contains a simple interest calculator implemented as a Bash script. The script computes simple interest using user input for principal, annual interest rate, and time in years.
 
-## Features
-- Responsive single-page design
-- Styled top navigation bar
-- About section with profile image and summary
-- Skills section with clearly listed skills
-- Projects section with styled project cards
-- Recommendations section with dynamic user submission
-- Popup confirmation after recommendation submission
-- Home icon for quick navigation to the top
+## Files
+- `simple-interest.sh` - Bash script that calculates simple interest.
+- `LICENSE` - Apache 2.0 license text.
+- `CODE_OF_CONDUCT.md` - Project code of conduct.
+- `CONTRIBUTING.md` - Contribution guidelines.
 
-## Sections
-- About
-- Skills
-- Projects
-- Recommendations
+## How to Run
+1. Open a terminal with Bash support (Git Bash, WSL, or Linux/macOS shell).
+2. Navigate to the project folder.
+3. Run:
 
-## Getting Started
-1. Clone the repository.
-2. Open `index.html` in a browser.
-3. Explore and interact with the recommendations form.
+```bash
+bash simple-interest.sh
+```
+
+4. Enter the principal, rate, and time when prompted.
+
+## Example
+- Principal: `1000`
+- Rate: `5`
+- Time: `2`
+
+Simple Interest = `100.00`
