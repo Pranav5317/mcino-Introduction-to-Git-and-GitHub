@@ -26,5 +26,6 @@ bash simple-interest.sh
 - Time: `2`
 
 Simple Interest = `100.00`
-\nMain branch preparation for merge test.
-\nBug fix typo branch merge test.
+
+Main branch preparation for merge test.
+Bug fix typo branch merge test.
