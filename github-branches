@@ -1,0 +1,12 @@
+git branch -avv
+  bug-fix-typo          e9bb989 Add bug-fix-typo change for merge test
+* main                  cf55a72 [origin/main] Resolve merge conflict and integrate origin/main
+  master                5aff3e6 [origin/master] Add forked-repo output for Task 6
+  remotes/origin/main   cf55a72 Resolve merge conflict and integrate origin/main
+  remotes/origin/master 5aff3e6 Add forked-repo output for Task 6
+
+git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean

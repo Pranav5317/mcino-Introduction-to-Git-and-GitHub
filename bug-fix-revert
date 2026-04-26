@@ -1,0 +1,21 @@
+curl.exe https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls
+[
+  {
+    "url": "https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/PR_NUMBER",
+    "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/PR_NUMBER",
+    "state": "open",
+    "title": "Bug fix revert",
+    "head": {
+      "label": "Pranav5317:bug-fix-revert",
+      "ref": "bug-fix-revert",
+      "repo": {
+        "full_name": "Pranav5317/mcino-Introduction-to-Git-and-GitHub",
+        "fork": true
+      }
+    },
+    "base": {
+      "label": "ibm-developer-skills-network:master",
+      "ref": "master"
+    }
+  }
+]
